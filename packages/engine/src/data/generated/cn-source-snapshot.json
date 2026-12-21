@@ -1,34 +1,34 @@
 {
   "shanghai": {
-    "hash": "2f829ed1e24860ba",
-    "checkedAt": "2026-09-12"
+    "hash": "1c134621778578e6",
+    "checkedAt": "2026-12-21"
   },
   "beijing": {
-    "hash": "0b1e576574431e4e",
-    "checkedAt": "2026-09-12"
+    "hash": "315556b4ff73a152",
+    "checkedAt": "2026-12-21"
   },
   "shenzhen": {
     "hash": "",
     "checkedAt": "2026-09-09"
   },
   "guangzhou": {
-    "hash": "80ce61534acef593",
-    "checkedAt": "2026-09-12"
+    "hash": "0e7a45509b45cfcd",
+    "checkedAt": "2026-12-21"
   },
   "hangzhou": {
     "hash": "",
     "checkedAt": "2026-09-09"
   },
   "nanjing": {
-    "hash": "d0e41e6363848cb2",
-    "checkedAt": "2026-09-12"
+    "hash": "b8b69ecffb10baf9",
+    "checkedAt": "2026-12-21"
   },
   "chengdu": {
     "hash": "",
     "checkedAt": "2026-09-09"
   },
   "wuhan": {
-    "hash": "0024014c0efe7f1e",
-    "checkedAt": "2026-09-12"
+    "hash": "8396eece95177740",
+    "checkedAt": "2026-12-21"
   }
 }
